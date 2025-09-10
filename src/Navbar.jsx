@@ -64,7 +64,7 @@ function Navbar() {
               >
                 Log In
               </Link>
-              <Link
+              <Link 
                 to="/signup"
                 className="font-medium text-sm transition-all duration-200 hover:underline"
                 style={{ color: "#00355f" }}
@@ -74,7 +74,7 @@ function Navbar() {
             </div>
             <button
               className="text-white px-6 py-2.5 rounded-lg font-medium text-sm shadow-sm transition-all duration-200"
-              style={{ backgroundColor: "#eec218", color: "#00355f" }}
+              style={{ backgroundColor: "#eec218", color: "#00355f" }}  
             >
               Book Now
             </button>
